@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="referrer" content="no-referrer" />
-  <title>창현모바일 | 매장 전용 판매관리 &amp; 시트 연동</title>
+  <title>창현통신 | 매장 전용 판매관리 &amp; 시트 연동</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,7 +31,7 @@
           <i data-lucide="shield-check" class="w-4 h-4"></i>
           <span>Store Admin Only</span>
         </div>
-        <h1 class="text-xl font-bold tracking-tight">창현모바일</h1>
+        <h1 class="text-xl font-bold tracking-tight">창현통신</h1>
         <p class="text-slate-300 text-sm mt-1">매장 전용 판매관리 · 구글 시트 연동</p>
       </div>
 
@@ -109,7 +109,7 @@
           <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 font-bold text-sm shadow-sm">창현</div>
           <div class="min-w-0">
             <div class="flex items-center gap-2">
-              <span id="store-name-label" class="font-bold text-slate-900 text-sm sm:text-base truncate">창현모바일</span>
+              <span id="store-name-label" class="font-bold text-slate-900 text-sm sm:text-base truncate">창현통신</span>
               <span id="role-badge" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">사장님</span>
             </div>
             <p class="text-[11px] text-slate-500 truncate">실시간 판매등록 · 구글 시트 자동 전송</p>
@@ -419,7 +419,7 @@
               <span>시트 정산 조회</span>
               <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800">사장님 전용</span>
             </h2>
-            <p class="text-xs text-slate-500 mt-0.5">구글 시트(창현모바일)의 판매 행 전체와 시트가 계산한 총 마진을 읽어옵니다. 왼쪽 카드는 시트 '전체 정산'과 같은 기준입니다.</p>
+            <p class="text-xs text-slate-500 mt-0.5">구글 시트(창현통신)의 판매 행 전체와 시트가 계산한 총 마진을 읽어옵니다. 왼쪽 카드는 시트 '전체 정산'과 같은 기준입니다.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <input id="settle-month" type="month"
@@ -1119,7 +1119,7 @@
           </p>
           <pre id="gas-code-block" class="text-[11px] bg-slate-900 text-emerald-300 p-3 rounded-lg overflow-x-auto leading-relaxed max-h-64 overflow-y-auto">/**
  * ============================================================
- *  창현모바일 · 판매관리 시트 연동 (Code.gs)
+ *  창현통신 · 판매관리 시트 연동 (Code.gs)
  *  ------------------------------------------------------------
  *  · 이 파일은 Google 스프레드시트의 [확장 프로그램 &gt; Apps Script]에 붙여넣는 서버 코드입니다.
  *  · 관리자 페이지(template/admin/index.html)의 4대 핵심 기능
@@ -1129,7 +1129,7 @@
  *
  *  ★ 출처 상태 표기 (중요)
  *    - 이 템플릿은 실제 운영 시스템(부가 기능까지 포함된 원본)의 Code.gs v23(코드 버전 2026-12-30-1)을
- *      기준으로, 창현모바일 인계 범위(4대 핵심 기능 + 개통취소 + 중고폰 마진 별도 란)에 맞춰
+ *      기준으로, 창현통신 인계 범위(4대 핵심 기능 + 개통취소 + 중고폰 마진 별도 란)에 맞춰
  *      재구성한 "템플릿"입니다.
  *    - 원본 운영본에는 인계 범위 밖 기능(외부 채널 접수·단골 문자·비서 현황·페이백 입금 리스트 등)이
  *      인계 범위 밖 기능이 더 들어 있었고, 이 템플릿에서는 그 기능들을 제거했습니다.
@@ -1138,14 +1138,14 @@
  *      원본과 같은 방식으로 유지했습니다.
  *
  *  ★ 월별 매출 파일 자동 생성 (AUTO_MONTHLY_FILE)
- *    true  : 전송 시점의 '창현모바일 YY년 M월' 파일이 드라이브에 없으면,
+ *    true  : 전송 시점의 '창현통신 YY년 M월' 파일이 드라이브에 없으면,
  *            지금 이 스프레드시트를 그대로 복사해 새 달 파일을 만듭니다.
  *            (서식·수식·색상·시트 구성 유지, 판매 데이터 행만 비움)
  *    false : 자동 생성을 끄고 이름이 같은 파일이 있을 때만 기록합니다.
  *    ※ 처음 배포/실행할 때 DriveApp 권한 승인 1회가 필요합니다.
  *
  *  ★ 매월 1일 전 자동으로 다음 달 파일 만들기 (2026-12-30 지시 반영)
- *    · createSpreadsheetForMonth(년, 월)  — 지정한 달의 '창현모바일 YY년 M월' 파일을 만들어 등록
+ *    · createSpreadsheetForMonth(년, 월)  — 지정한 달의 '창현통신 YY년 M월' 파일을 만들어 등록
  *    · createNextMonthSpreadsheet()      — 지금 달의 다음 달 파일을 미리 만들어 둠
  *    · monthlyRolloverJob()              — 트리거가 매월 호출하는 함수(다음 달 파일 생성)
  *    · setupMonthlyTrigger()             — 매월 28일 09시경에 monthlyRolloverJob이 돌도록 시간 기반 트리거 설치
@@ -1155,13 +1155,13 @@
  *      (스프레드시트 안에 '설정' 탭이 있으면 그 탭에도 목록을 적어 둡니다)
  *    · 복사할 때는 판매 탭의 '데이터 행'만 비우고 헤더·열 너비·서식·드롭다운·조건부서식·
  *      '전체 정산' 수식(중고폰 마진 별도 합계 행 포함)·모든 탭 구조는 그대로 보존합니다.
- *    · 이미 '창현모바일 YY년 M월' 파일이 있으면 건너뜁니다(중복 생성 방지).
+ *    · 이미 '창현통신 YY년 M월' 파일이 있으면 건너뜁니다(중복 생성 방지).
  * ============================================================
  */
 
-var STORE_NAME = '창현모바일';          // ★ 매장명
+var STORE_NAME = '창현통신';          // ★ 매장명
 var AUTO_MONTHLY_FILE = true;           // 월이 바뀌면 새 매출 파일 자동 생성
-var FILE_NAME_PREFIX = STORE_NAME;      // 월별 파일 이름 접두어: '창현모바일 26년 12월'
+var FILE_NAME_PREFIX = STORE_NAME;      // 월별 파일 이름 접두어: '창현통신 26년 12월'
 
 // 휴대폰 3사 판매 탭 — 원본 운영 시트와 같은 열 구성(SKT 탭과 KT/LG 탭의 열 위치가 다름)
 var SHEET_NAMES = ['SKT', 'KT', 'LG U+'];
@@ -1275,7 +1275,7 @@ function showSetupInfo() {
   try {
     trg = ScriptApp.getProjectTriggers().map(function (t) { return t.getHandlerFunction(); });
   } catch (e) {}
-  var info = '=== 창현모바일 설정 정보 ===\n'
+  var info = '=== 창현통신 설정 정보 ===\n'
     + 'ADMIN_API_TOKEN: ' + token + '\n'
     + '연결된 시트: ' + (ss ? ss.getName() : '없음') + '\n'
     + '월 자동 생성: ' + (AUTO_MONTHLY_FILE ? 'ON' : 'OFF') + '\n'
@@ -1289,7 +1289,7 @@ function showSetupInfo() {
 
 /* ============================================================
  *  월별 스프레드시트 목록 (MONTHLY_SHEETS)
- *    { "2026-12": { id: "&lt;시트ID&gt;", name: "창현모바일 26년 12월", createdAt: "..." }, ... }
+ *    { "2026-12": { id: "&lt;시트ID&gt;", name: "창현통신 26년 12월", createdAt: "..." }, ... }
  *  · 값은 이 스크립트(ScriptProperties)에만 저장한다. (코드/공개 저장소에 시트 ID를 적지 않는다)
  * ============================================================ */
 function loadMonthlyRegistry_() {
@@ -1343,7 +1343,7 @@ function writeMonthlyRegistryToSettings_(ss) {
 }
 
 /**
- * 지정한 연·월의 '창현모바일 YY년 M월' 스프레드시트를 만든다.
+ * 지정한 연·월의 '창현통신 YY년 M월' 스프레드시트를 만든다.
  *  · 이미 있으면 건너뛴다(중복 생성 방지).
  *  · 기준 파일(직전 달 파일 → 없으면 지금 열려 있는 스프레드시트)을 통째로 복사한 뒤,
  *    판매 탭의 데이터 행만 비운다. 헤더·서식·수식(전체 정산 포함)·탭 구조는 그대로 남는다.
@@ -1495,7 +1495,7 @@ function jsonOut_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
-/** '창현모바일 26년 12월' 같은 이름에서 연·월을 읽는다 */
+/** '창현통신 26년 12월' 같은 이름에서 연·월을 읽는다 */
 function parseMonthFromName_(name) {
   var m = String(name || '').match(/(\d{2,4})\s*년\s*(\d{1,2})\s*월/);
   if (!m) return null;
@@ -2237,7 +2237,7 @@ function noticeDoneSync_(data) {
 }
 </pre>
           <ol class="text-[11px] text-slate-600 list-decimal list-inside space-y-1.5 leading-relaxed">
-            <li>구글 드라이브의 <strong>창현모바일</strong> 시트에서 <strong>확장 프로그램 &gt; Apps Script</strong>를 엽니다.</li>
+            <li>구글 드라이브의 <strong>창현통신</strong> 시트에서 <strong>확장 프로그램 &gt; Apps Script</strong>를 엽니다.</li>
             <li>위 코드를 붙여넣고 저장한 뒤 우측 상단 <strong>배포 &gt; 새 배포 &gt; 유형: 웹 앱</strong>을 선택합니다. (실행 계정: 본인 / 액세스 권한: <strong>모든 사용자</strong>)</li>
             <li>이미 배포한 적이 있다면 <strong>배포 관리 → 연필(편집) → 버전: 새 버전 → 배포</strong>로 올려 주세요. 코드만 붙여넣고 새 버전을 만들지 않으면 이전 버전이 계속 동작합니다.</li>
             <li><strong>처음 한 번 권한 승인</strong>이 필요합니다. [액세스 승인] → 계정 선택 → <strong>고급 &gt; (안전하지 않음)으로 이동 &gt; 허용</strong>을 눌러 주세요.(새 달 파일 자동 생성에 DriveApp 권한이 쓰입니다)</li>
@@ -2343,14 +2343,14 @@ function noticeDoneSync_(data) {
 
 <script>
 /* ============================================================
-   ① 설정 — 창현모바일용으로 여기만 바꾸면 됩니다
+   ① 설정 — 창현통신용으로 여기만 바꾸면 됩니다
    ============================================================ */
 var CONFIG = {
-  STORE_NAME: '창현모바일',
-  STORE_PHONE: '010-0000-0000',                       // 예시 — 매장 전화번호로 바꾸세요
+  STORE_NAME: '창현통신',
+  STORE_PHONE: '010-4322-7929',                       // 예시 — 매장 전화번호로 바꾸세요
   APPS_SCRIPT_URL: 'YOUR_APPS_SCRIPT_WEB_APP_URL',     // 배포 후 .../exec 주소로 바꾸세요
   SPREADSHEET_URL: 'YOUR_SPREADSHEET_URL',             // 스프레드시트 주소 (설정 창 '스프레드시트 열기' 버튼용)
-  FILE_NAME_PREFIX: '창현모바일',                     // Code.gs 의 FILE_NAME_PREFIX 와 같아야 합니다
+  FILE_NAME_PREFIX: '창현통신',                     // Code.gs 의 FILE_NAME_PREFIX 와 같아야 합니다
   EXPECTED_CODE_VERSION: '2026-12-30-1',               // Code.gs 의 CODE_VERSION 과 같아야 최신
   STORAGE_PREFIX: 'changhyun_admin_',                  // localStorage 키 접두어
   ADDON_NAMES: {                                       // 통신사별 부가서비스 이름 (원본과 같은 순서)
@@ -2362,7 +2362,7 @@ var CONFIG = {
 
 /* ============================================================
    ② 예시 시세표 — ★ 아래 기종·출고가·공시지원금·추가지원금·정책은
-      모두 "예시 값"입니다. 창현모바일 실제 단가로 바꿔서 쓰세요.
+      모두 "예시 값"입니다. 창현통신 실제 단가로 바꿔서 쓰세요.
    ------------------------------------------------------------
    · storages : 용량별 출고가(원)
    · pub      : 통신사별 공시지원금(원)
@@ -5419,7 +5419,7 @@ var CARRIER_PLANS = {
       var csv = '\uFEFF' + headers.join(',') + '\n' + lines.join('\n');
       var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
       var url = URL.createObjectURL(blob);
-      var a = document.createElement('a'); a.href = url; a.download = '창현모바일_판매내역_' + state.salesMonth + '.csv';
+      var a = document.createElement('a'); a.href = url; a.download = '창현통신_판매내역_' + state.salesMonth + '.csv';
       document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
     });
     document.getElementById('sales-table-body').addEventListener('click', async function (e) {
