@@ -77,9 +77,12 @@
       <details id="login-advanced" class="border-t border-slate-200 bg-slate-50/70">
         <summary class="px-6 py-3 text-xs font-bold text-slate-600 cursor-pointer select-none">처음 설치했나요? · 서버 연결 / 사장님 계정 만들기</summary>
         <div class="px-6 pb-5 space-y-2.5">
+          <label for="login-sheet-url" class="block text-[11px] font-semibold text-slate-600">Apps Script 웹 앱 URL (<code>.../exec</code>)</label>
+          <input id="login-sheet-url" type="url" autocomplete="off" placeholder="https://script.google.com/macros/s/.../exec"
+            class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-500" />
           <label for="login-token" class="block text-[11px] font-semibold text-slate-600">서버 인증키 (ADMIN_API_TOKEN)</label>
           <div class="flex gap-2">
-            <input id="login-token" type="password" autocomplete="off" placeholder="Apps Script 스크립트 속성의 ADMIN_API_TOKEN"
+            <input id="login-token" type="password" autocomplete="off" placeholder="Apps Script 실행 로그의 ADMIN_API_TOKEN"
               class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-500" />
             <button id="btn-login-token" type="button" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold shrink-0">저장 · 연결 확인</button>
           </div>
@@ -5169,12 +5172,16 @@ var CARRIER_PLANS = {
       }
     });
     document.getElementById('btn-login-token').addEventListener('click', async function () {
+      var uEl = document.getElementById('login-sheet-url');
+      if (uEl && uEl.value.trim()) {
+        lsSet(SK.SHEET_URL, normalizeSheetUrl(uEl.value));
+      }
       var v = document.getElementById('login-token').value.trim();
       if (v) setAdminApiToken(v);
       state.sheetUrl = resolveSheetUrl();
       state.sheetCodeVersion = '';
       authSyncedOnce = false;
-      if (!state.sheetUrl) { setLoginConnStatus('CONFIG.APPS_SCRIPT_URL 에 웹 앱 URL을 넣거나, 설정에서 URL을 저장하세요.', true); return; }
+      if (!state.sheetUrl) { setLoginConnStatus('Apps Script 웹 앱 URL(.../exec)을 입력해 주세요.', true); return; }
       if (!getAdminApiToken()) { setLoginConnStatus('서버 인증키를 입력해 주세요.', true); return; }
       var ver = await fetchCodeVersion();
       await syncAuthFromSheet();
@@ -5637,6 +5644,8 @@ var CARRIER_PLANS = {
   state.salesMonth = currentYm();
   state.viewRows = state.sales.filter(function (s) { return String(s.soldAt || '').slice(0, 7) === currentYm() || !s.soldAt; });
   document.getElementById('store-name-label').textContent = CONFIG.STORE_NAME;
+  var _lsu = document.getElementById('login-sheet-url');
+  if (_lsu) _lsu.value = lsGet(SK.SHEET_URL, '') || configUrlOrEmpty(CONFIG.APPS_SCRIPT_URL) || '';
 
   (async function boot() {
     if (state.sheetUrl && getAdminApiToken()) { authSyncPromise = syncAuthFromSheet(); await authSyncPromise; }
