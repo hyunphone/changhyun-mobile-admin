@@ -5109,9 +5109,10 @@ var CARRIER_PLANS = {
     if (name === 'sales') { autoImportSalesFromSheet(); }
   }
 
-  var appInitialized = false;
+  var appInitialized = false, eventsBound = false;
   function initAppAfterLogin() {
-    if (!appInitialized) { appInitialized = true; bindEvents(); }
+    if (!eventsBound) { eventsBound = true; bindEvents(); }
+    if (!appInitialized) { appInitialized = true; }
     updateSheetStatusBadge();
     renderPriceTable();
     updateModelCount();
@@ -5183,6 +5184,7 @@ var CARRIER_PLANS = {
       authSyncedOnce = false;
       if (!state.sheetUrl) { setLoginConnStatus('Apps Script 웹 앱 URL(.../exec)을 입력해 주세요.', true); return; }
       if (!getAdminApiToken()) { setLoginConnStatus('서버 인증키를 입력해 주세요.', true); return; }
+      setLoginConnStatus('연결 확인 중...', false);
       var ver = await fetchCodeVersion();
       await syncAuthFromSheet();
       if (authSyncedOnce) setLoginConnStatus((document.getElementById('login-conn-status').textContent || '서버 연결됨') + ' · 코드 버전 ' + ver, false);
@@ -5646,6 +5648,7 @@ var CARRIER_PLANS = {
   document.getElementById('store-name-label').textContent = CONFIG.STORE_NAME;
   var _lsu = document.getElementById('login-sheet-url');
   if (_lsu) _lsu.value = lsGet(SK.SHEET_URL, '') || configUrlOrEmpty(CONFIG.APPS_SCRIPT_URL) || '';
+  if (!eventsBound) { eventsBound = true; bindEvents(); }
 
   (async function boot() {
     if (state.sheetUrl && getAdminApiToken()) { authSyncPromise = syncAuthFromSheet(); await authSyncPromise; }
