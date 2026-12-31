@@ -239,7 +239,7 @@
             <span class="block text-[11px] text-emerald-800/80 mt-1">※ 이 템플릿의 기종·가격·정책은 모두 <b>예시 값</b>입니다. 파일 맨 위 <code>PRICE_DB</code>에서 실제 단가로 바꾸세요.</span>
           </div>
           <div class="text-[11px] text-emerald-800 bg-white/80 px-3 py-1.5 rounded-lg border border-emerald-200 shrink-0">
-            통신사 탭: SKT · KT · LG U+ · 알뜰폰1 · 알뜰폰2
+            거래처·통신사 탭: SKT (PS) · 광운대리점 · KT · LG U+ · 알뜰폰1 · 알뜰폰2
           </div>
         </div>
 
@@ -256,7 +256,7 @@
             <span class="text-lg">🌐</span>
             <div>
               <div class="text-xs font-bold text-sky-800">유선(인터넷·TV) 등록</div>
-              <p class="text-[11px] text-slate-500 mt-0.5">SKT · KT · LG U+ 시트에 ‘인’으로 기록</p>
+              <p class="text-[11px] text-slate-500 mt-0.5">SKT (PS) · 광운대리점 · KT · LG U+ 시트에 ‘인’으로 기록</p>
             </div>
           </button>
           <button type="button" class="open-mvno-btn bg-white hover:bg-violet-50 rounded-2xl border border-violet-200 p-3 flex items-center gap-2.5 text-left transition">
@@ -281,8 +281,9 @@
 
             <div class="flex flex-wrap items-center gap-2">
               <div id="carrier-filter-group" class="inline-flex rounded-lg bg-slate-100 p-0.5">
-                <button type="button" data-carrier="ALL" class="carrier-filter-btn px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-slate-900 shadow-sm">3사 비교</button>
-                <button type="button" data-carrier="SKT" class="carrier-filter-btn px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900">SKT</button>
+                <button type="button" data-carrier="ALL" class="carrier-filter-btn px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-slate-900 shadow-sm">전체 비교</button>
+                <button type="button" data-carrier="SKT" class="carrier-filter-btn px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900">SKT (PS)</button>
+                <button type="button" data-carrier="광운대리점" class="carrier-filter-btn px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900">광운대리점</button>
                 <button type="button" data-carrier="KT" class="carrier-filter-btn px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900">KT</button>
                 <button type="button" data-carrier="LG U+" class="carrier-filter-btn px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900">LG U+</button>
               </div>
@@ -451,7 +452,8 @@
             <select id="settle-sheet-filter"
               class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-amber-500">
               <option value="ALL">전체 시트</option>
-              <option value="SKT">SKT</option>
+              <option value="SKT">SKT (PS)</option>
+              <option value="광운대리점">광운대리점</option>
               <option value="KT">KT</option>
               <option value="LG U+">LG U+</option>
               <option value="알뜰폰1">알뜰폰1</option>
@@ -679,7 +681,8 @@
             <div>
               <label for="opt-carrier" class="block text-[10px] font-semibold text-slate-500 mb-0.5">통신사</label>
               <select id="opt-carrier" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 bg-white text-xs">
-                <option value="SKT">SKT</option>
+                <option value="SKT">SKT (PS)</option>
+                <option value="광운대리점">광운대리점</option>
                 <option value="KT">KT</option>
                 <option value="LG U+">LG U+</option>
               </select>
@@ -902,7 +905,8 @@
           <div>
             <label for="wired-carrier" class="block text-[10px] font-semibold text-slate-500 mb-0.5">통신사</label>
             <select id="wired-carrier" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 bg-white text-xs">
-              <option value="SKT">SKT</option>
+              <option value="SKT">SKT (PS)</option>
+              <option value="광운대리점">광운대리점</option>
               <option value="KT">KT</option>
               <option value="LG U+">LG U+</option>
             </select>
@@ -1160,7 +1164,7 @@
             <button id="btn-copy-code" type="button" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold">코드 전체 복사</button>
           </div>
           <p class="text-[11px] text-slate-600 leading-relaxed">
-            아래는 이 템플릿과 한 세트인 <strong>Code.gs (코드 버전 2026-12-30-1)</strong>입니다.
+            아래는 이 템플릿과 한 세트인 <strong>Code.gs (코드 버전 2026-12-31-1)</strong>입니다.
             구글 시트에서 <strong>확장 프로그램 &gt; Apps Script</strong>를 열어 붙여넣고 저장한 뒤
             <strong>배포 &gt; 새 배포 &gt; 웹 앱</strong>(실행 계정: 본인 / 액세스 권한: 모든 사용자)으로 배포하세요.
             이미 배포한 적이 있으면 <strong>배포 관리 → 연필(편집) → 버전: 새 버전 → 배포</strong>로 올려 주세요.
@@ -1190,6 +1194,12 @@
  *    · 로그인: 계정(AUTH_CONFIG SHA-256) + 서버 인증키(ADMIN_API_TOKEN) + 등록 기기(DEVICE_REGISTRY)
  *    · 기기 등록: 첫 기기 자동 승인 → 추가 기기는 등록 코드 → 사장님 기기에서 승인 → [등록 해제] 가능
  *
+ *  ★ 2026-12-31-1 추가: SK 거래처 2곳으로 분리 — PS(SKT 탭) + 광운대리점(광운대리점 탭)
+ *    · 광운대리점은 SKT와 같은 25열 구조(A~Y, 총 S · 특이사항 T · 중고폰 마진 Y)를 쓰며,
+ *      SHEET_MAP['광운대리점'] = '광운대리점' 으로 입력·조회·개통취소·중고폰 마진이 해당 탭으로 라우팅됩니다.
+ *    · 숨김 정책 관리 탭 '광운대리점 DB' 는 월별 파일 복사(createNextMonthSpreadsheet 등)에서도
+ *      지우거나 비우지 않고 숨김 상태와 내용을 그대로 보존합니다.
+ *
  *  ★ 월별 매출 파일 자동 생성 (AUTO_MONTHLY_FILE)
  *    true  : 전송 시점의 '창현통신 YY년 M월' 파일이 드라이브에 없으면,
  *            지금 이 스프레드시트를 그대로 복사해 새 달 파일을 만듭니다.
@@ -1216,12 +1226,16 @@ var STORE_NAME = '창현통신';          // ★ 매장명
 var AUTO_MONTHLY_FILE = true;           // 월이 바뀌면 새 매출 파일 자동 생성
 var FILE_NAME_PREFIX = STORE_NAME;      // 월별 파일 이름 접두어: '창현통신 26년 12월'
 
-// 휴대폰 3사 판매 탭 — 원본 운영 시트와 같은 열 구성(SKT 탭과 KT/LG 탭의 열 위치가 다름)
-var SHEET_NAMES = ['SKT', 'KT', 'LG U+'];
+// 휴대폰 판매 탭 — 원본 운영 시트와 같은 열 구성(SKT·광운대리점 탭과 KT/LG 탭의 열 위치가 다름)
+// ★ 2026-12-31-1: SK 거래처가 PS(SKT) 외에 '광운대리점' 한 곳 더 있다 (SKT와 같은 25열 구조)
+var SHEET_NAMES = ['SKT', '광운대리점', 'KT', 'LG U+'];
 // 알뜰폰 판매 탭 — 1행 헤더 이름 기준으로 읽고 씀(열 순서가 바뀌어도 동작)
 var MVNO_SHEETS = ['알뜰폰1', '알뜰폰2'];
 var ALL_SHEET_NAMES = SHEET_NAMES.concat(MVNO_SHEETS);
-var SHEET_MAP = { 'SKT': 'SKT', 'KT': 'KT', 'LG U+': 'LG U+', 'LG': 'LG U+', '알뜰폰1': '알뜰폰1', '알뜰폰2': '알뜰폰2' };
+var SHEET_MAP = { 'SKT': 'SKT', 'SKT (PS)': 'SKT', 'PS': 'SKT', '광운대리점': '광운대리점', 'KT': 'KT', 'LG U+': 'LG U+', 'LG': 'LG U+', '알뜰폰1': '알뜰폰1', '알뜰폰2': '알뜰폰2' };
+// ★ SKT 계열(25열 A~Y 구조: 총 S · 특이사항 T · 중고폰 마진 Y)을 함께 쓰는 거래처 탭
+var SKT_FAMILY_SHEETS = ['SKT', '광운대리점'];
+function isSktFamilySheet_(name) { return SKT_FAMILY_SHEETS.indexOf(String(name || '').trim()) &gt;= 0; }
 
 var DATA_ROW_START = 2;                 // 헤더(1행)는 건드리지 않음
 var DATA_ROW_END = 101;                 // 기록 범위(2~101행)
@@ -1253,11 +1267,30 @@ var ETC_CLEAR_COLS = 19;    // A~S (1~19)
 
 /** ★ 2026-12-30-1: 중고폰 마진 별도 열 — 1행 헤더 '중고폰 마진(원)'가 있는 열에만 씁니다 */
 var USED_MARGIN_HEADER = '중고폰 마진(원)';
-var USED_MARGIN_COLS = { 'SKT': 25, 'KT': 26, 'LG U+': 26, '알뜰폰1': 13, '알뜰폰2': 16 };   // 헤더가 비어 있을 때만 쓰는 기본 위치(Y·Z·M·P)
+var USED_MARGIN_COLS = { 'SKT': 25, '광운대리점': 25, 'KT': 26, 'LG U+': 26, '알뜰폰1': 13, '알뜰폰2': 16 };   // 헤더가 비어 있을 때만 쓰는 기본 위치(Y·Z·M·P)
 
-var CODE_VERSION = '2026-12-30-1';   // 배포본 확인용 — 연결 테스트 응답에 표시된다
+var CODE_VERSION = '2026-12-31-1';   // 배포본 확인용 — 연결 테스트 응답에 표시된다
 var MONTHLY_REGISTRY_PROP = 'MONTHLY_SHEETS';   // 월별 스프레드시트 목록(JSON)을 두는 ScriptProperties 키
 var SETTINGS_TAB_NAME = '설정';                  // 있으면 월별 목록을 함께 적어 두는(선택) 탭 이름
+
+/* ★ 2026-12-31-1: 정책 관리용 숨김 DB 탭
+ *   · '광운대리점 DB' 는 광운대리점 정책(모델·용량·가입유형·요금제·정책·부가서비스) 관리용 숨김 탭이다.
+ *   · 월별 파일을 만들 때(통째로 복사) 숨김 상태와 내용을 그대로 보존해야 하며,
+ *     어떤 코드 경로에서도 삭제·초기화(clear)하지 않는다. */
+var POLICY_DB_TAB_NAMES = ['광운대리점 DB'];
+function isPolicyDbTab_(name) { return POLICY_DB_TAB_NAMES.indexOf(String(name || '').trim()) &gt;= 0; }
+
+/** 월별 복사본(newSs)에서 정책 관리용 숨김 DB 탭이 숨김 상태 그대로 남아 있는지 확인한다.
+ *  · makeCopy 가 숨김 탭·내용을 함께 복사하지만, 숨김이 풀렸다면 다시 숨긴다. 내용은 건드리지 않는다. */
+function preservePolicyDbTabs_(ss) {
+  if (!ss) return;
+  for (var i = 0; i &lt; POLICY_DB_TAB_NAMES.length; i++) {
+    try {
+      var sh = ss.getSheetByName(POLICY_DB_TAB_NAMES[i]);
+      if (sh &amp;&amp; !sh.isSheetHidden()) sh.hideSheet();
+    } catch (e) {}
+  }
+}
 
 /* ============================================================
  *  ★ 서버 인증 토큰 (ADMIN_API_TOKEN)
@@ -1657,6 +1690,7 @@ function createSpreadsheetForMonth(year, month) {
     var sh = newSs.getSheetByName(ALL_SHEET_NAMES[s]);
     if (sh) clearDataRows_(sh, ALL_SHEET_NAMES[s]);
   }
+  preservePolicyDbTabs_(newSs);   // ★ 2026-12-31-1: 숨김 '광운대리점 DB' 탭은 내용·숨김 그대로 보존
 
   registerMonthlySheet_(ym, newSs.getId(), targetName);
   writeMonthlyRegistryToSettings_(newSs);
@@ -1835,6 +1869,7 @@ function resolveTargetSpreadsheet_(data, now, allowCreate) {
     var sh = newSs.getSheetByName(ALL_SHEET_NAMES[s]);
     if (sh) clearDataRows_(sh, ALL_SHEET_NAMES[s]);
   }
+  preservePolicyDbTabs_(newSs);   // ★ 2026-12-31-1: 숨김 '광운대리점 DB' 탭은 내용·숨김 그대로 보존
   // ★ 새 달 파일을 월별 목록에 등록한다 — /admin/ 월 전환 조회가 바로 이어지도록
   registerMonthlySheet_(ym, newSs.getId(), targetName);
   writeMonthlyRegistryToSettings_(newSs);
@@ -1843,6 +1878,8 @@ function resolveTargetSpreadsheet_(data, now, allowCreate) {
 
 /** 헤더를 제외한 판매 데이터 행만 비운다 (기존 기록 위치/수식 열은 유지) */
 function clearDataRows_(sheet, sheetName) {
+  // ★ 2026-12-31-1: 정책 관리용 숨김 DB 탭(광운대리점 DB)은 절대 비우지 않는다
+  if (isPolicyDbTab_(sheetName)) return;
   var lastRow = sheet.getLastRow();
   var end = Math.min(Math.max(lastRow, DATA_ROW_START), DATA_ROW_END);
   var isMvno = MVNO_SHEETS.indexOf(sheetName) &gt;= 0;
@@ -1859,7 +1896,7 @@ function clearDataRows_(sheet, sheetName) {
     }
     if (isMvno) {
       clearMvnoRow_(sheet, row);    // 알뜰폰: 헤더 기준으로 값 칸만 비운다 ('총' 수식은 보존)
-    } else if (sheetName === 'SKT') {
+    } else if (isSktFamilySheet_(sheetName)) {
       sheet.getRange(row, 1, 1, SKT_CLEAR_COLS).clearContent();   // A~R (S열 총 수식 유지)
       sheet.getRange(row, SKT_MEMO_COL).clearContent();            // T열 특이사항
       if (umColSheet) sheet.getRange(row, umColSheet).clearContent();     // ★ 중고폰 마진
@@ -2112,7 +2149,9 @@ function doPost_(e) {
     return jsonOut_({ result: 'error', ver: CODE_VERSION, msg: '알 수 없는 요청(action=' + actionNow + ')입니다. Code.gs 배포본을 확인해 주세요.' });
   }
   var dataSheet = String(data.sheetName || '').trim();
-  var sheetName = (MVNO_SHEETS.indexOf(dataSheet) &gt;= 0) ? dataSheet : (SHEET_MAP[String(data.carrier || '').trim()] || 'SKT');
+  // ★ 2026-12-31-1: 광운대리점 라우팅 — sheetName 또는 carrier 로 들어온 거래처를 해당 탭에 그대로 매핑
+  var sheetName = (MVNO_SHEETS.indexOf(dataSheet) &gt;= 0) ? dataSheet
+    : (SHEET_NAMES.indexOf(dataSheet) &gt;= 0 ? dataSheet : (SHEET_MAP[String(data.carrier || '').trim()] || 'SKT'));
   var isMvno = MVNO_SHEETS.indexOf(sheetName) &gt;= 0;
   var isDelete = (data.action === 'delete');
 
@@ -2177,10 +2216,10 @@ function doPost_(e) {
     };
     if (isMvno) {
       clearMvnoRow_(sheet, delRow);   // 알뜰폰: 헤더 기준 (다른 열·총 수식은 그대로)
-    } else if (sheetName === 'SKT') {
+    } else if (isSktFamilySheet_(sheetName)) {
       clearRowCols_(SKT_CLEAR_COLS);   // A~R (1~18)
       clearCell_(SKT_MEMO_COL);         // T 특이사항
-      var umDelS = usedMarginCol_(sheet) || USED_MARGIN_COLS['SKT'];   // ★ 중고폰 마진(별도 열)도 함께 비운다
+      var umDelS = usedMarginCol_(sheet) || USED_MARGIN_COLS[sheetName] || USED_MARGIN_COLS['SKT'];   // ★ 중고폰 마진(별도 열)도 함께 비운다
       if (umDelS) clearCell_(umDelS);
     } else {
       clearRowCols_(ETC_CLEAR_COLS);   // A~S (1~19)
@@ -2236,8 +2275,9 @@ function doPost_(e) {
 
   // H: 정책 공통
   sheet.getRange(targetRow, 8).setValue(toUnit(data.policy));
-  if (sheetName === 'SKT') {
-    // SKT 탭: J(10) 부가1(마스콜3) · K(11) 부가2(All케어) · M(13) 히든 · N(14) 스팟 · O(15) 유심
+  // ★ 2026-12-31-1: SKT 계열 탭(SKT=PS · 광운대리점)은 같은 25열 구조로 기록한다
+  if (isSktFamilySheet_(sheetName)) {
+    // SKT · 광운대리점 탭: J(10) 부가1(마스콜3) · K(11) 부가2(All케어) · M(13) 히든 · N(14) 스팟 · O(15) 유심
     //          P(16) 추가지원금 · Q(17) 추가지원 플러스 · R(18) P/B · T(20) 특이사항  (S열 총 수식 유지)
     sheet.getRange(targetRow, 10).setValue(toUnit(data.addon1Rebate));
     sheet.getRange(targetRow, 11).setValue(toUnit(data.addon2Rebate));
@@ -2370,7 +2410,7 @@ function listSales_(params) {
     var last = Math.min(Math.max(sh.getLastRow(), DATA_ROW_START), DATA_ROW_END);
     if (last &lt; DATA_ROW_START) { out.sheets.push({ name: sn, count: 0 }); continue; }
     var mvColsRead = isMvno ? mvnoCols_(sh) : null;
-    var isSktTab = (sn === 'SKT');
+    var isSktTab = isSktFamilySheet_(sn);   // ★ 2026-12-31-1: SKT=PS · 광운대리점 모두 25열 구조
     var defaultUmCol = isMvno ? USED_MARGIN_COLS[sn] : USED_MARGIN_COLS[sn];
     var umColRead = usedMarginCol_(sh) || (defaultUmCol || 0);   // ★ '중고폰 마진(원)' 열 (휴대폰·알뜰폰 모두 헤더 우선)
     var mobileMinWidth = isSktTab ? Math.max(SKT_MEMO_COL, umColRead) : Math.max(ETC_MEMO_COL, umColRead);
@@ -2418,7 +2458,7 @@ function listSales_(params) {
       var metaRaw = allMetaProps[metaKey];
       var metaObj = null;
       if (metaRaw) { try { metaObj = JSON.parse(metaRaw); } catch (e) {} }
-      // SKT 탭은 총 S(19) · 특이사항 T(20) · 부가 J/K, KT/LG 탭은 총 T(20) · 특이사항 U(21) · 부가 I/J/K
+      // SKT·광운대리점 탭은 총 S(19) · 특이사항 T(20) · 부가 J/K, KT/LG 탭은 총 T(20) · 특이사항 U(21) · 부가 I/J/K
       out.rows.push({
         sheet: sn,
         productType: (joinTypeVal.trim() === '인') ? 'wired' : 'mobile',
@@ -2653,10 +2693,11 @@ var CONFIG = {
   APPS_SCRIPT_URL: 'YOUR_APPS_SCRIPT_WEB_APP_URL',     // 배포 후 .../exec 주소로 바꾸세요
   SPREADSHEET_URL: 'YOUR_SPREADSHEET_URL',             // 스프레드시트 주소 (설정 창 '스프레드시트 열기' 버튼용)
   FILE_NAME_PREFIX: '창현통신',                     // Code.gs 의 FILE_NAME_PREFIX 와 같아야 합니다
-  EXPECTED_CODE_VERSION: '2026-12-30-1',               // Code.gs 의 CODE_VERSION 과 같아야 최신
+  EXPECTED_CODE_VERSION: '2026-12-31-1',               // Code.gs 의 CODE_VERSION 과 같아야 최신
   STORAGE_PREFIX: 'changhyun_admin_',                  // localStorage 키 접두어
-  ADDON_NAMES: {                                       // 통신사별 부가서비스 이름 (3사 기본 규칙과 같은 순서)
-    'SKT': ['마이스마트콜 (마스콜3)', '휴대폰 보험 (All케어)'],
+  ADDON_NAMES: {                                       // 거래처·통신사별 부가서비스 이름 (규칙과 같은 순서)
+    'SKT': ['마이스마트콜 (마스콜3)', '휴대폰 보험 (All케어)'],           // PS (SKT 시트)
+    '광운대리점': ['마이스마트콜 (마스콜3)', '휴대폰 보험 (All케어)'],     // 광운대리점 시트 (임시 이름 — 상세 확정 시 수정)
     'KT': ['필수팩L', '휴대폰 보험'],
     'LG U+': ['휴대폰 보험', '교보문고 (VAS1)', 'V컬러링 음악감상플러스 (VAS2)']
   }
@@ -2675,11 +2716,21 @@ var CONFIG = {
      (LTE 단말은 아래 LTE_DEVICE_NAMES 이름 또는 PRICE_DB 기종의 lte: true 로 지정)
    ============================================================ */
 var ADDON_RULES = {
-  'SKT': {
+  'SKT': {   // PS (SKT 시트)
     hasThird: false,
     name1: '마이스마트콜 (마스콜3)', sheet1: '마스콜3', miss1: 20000, reb1: 10000,
     name2: '휴대폰 보험 (All케어)', sheet2: 'All케어', miss2: 20000, reb2: 10000,
     bothBonus: true, bothEach: 15000
+  },
+  // ★ 광운대리점 (SKT 두 번째 거래처 · 광운대리점 시트) — 2026-12-31 임시값
+  //   사용자 안내: "부가서비스 추가가 2만원으로 상이한데, 자세한건 이따가 추가해줄게"
+  //   → 상세 규칙(부가서비스 이름·가입 리베이트·미가입 차감·세트 보너스)이 확정되면
+  //     이 블록만 수정하면 화면 계산에 즉시 반영됩니다. (PS 규칙과 완전히 분리)
+  '광운대리점': {
+    hasThird: false,
+    name1: '마이스마트콜 (마스콜3)', sheet1: '마스콜3', miss1: 20000, reb1: 0,
+    name2: '휴대폰 보험 (All케어)', sheet2: 'All케어', miss2: 20000, reb2: 0,
+    bothBonus: false, bothEach: 0
   },
   'KT': {
     hasThird: false,
@@ -2708,21 +2759,25 @@ var LTE_DEVICE_NAMES = ['갤럭시 A18', '산리오캐릭터즈 키즈폰'];
    · policy   : 통신사 → 가입유형별 기본 정책 리베이트(원)
    · lte      : (선택) true 이면 KT 필수팩L 미가입 고객 추가금을 3만 원으로 계산 (LTE 단말)
    · 화면 가격 = max(0, 출고가 − 공시지원금 − 기본 추가지원금)
+   · ★ 2026-12-31-1: SK 거래처 2곳 — 'SKT'(PS)와 '광운대리점'을 각각 독립 키로 관리합니다.
+     아래 '광운대리점' 금액은 아직 실제 단가가 확인되지 않아 SKT 예시값을 그대로 둔 임시값입니다.
    ============================================================ */
 var PRICE_DB = {
   models: [
     {
       id: 'galaxy-s26', cat: '갤럭시', name: '갤럭시 S26',
       storages: { '256GB': 1200000, '512GB': 1350000 },
-      carriers: ['SKT', 'KT', 'LG U+'],
-      pub: { 'SKT': 350000, 'KT': 330000, 'LG U+': 340000 },
+      carriers: ['SKT', '광운대리점', 'KT', 'LG U+'],
+      pub: { 'SKT': 350000, '광운대리점': 350000, 'KT': 330000, 'LG U+': 340000 },
       extra: {
         'SKT': { '번호이동': 300000, '기기변경': 250000 },
+        '광운대리점': { '번호이동': 300000, '기기변경': 250000 },
         'KT': { '번호이동': 280000, '기기변경': 230000 },
         'LG U+': { '번호이동': 320000, '기기변경': 260000 }
       },
       policy: {
         'SKT': { '번호이동': 600000, '기기변경': 550000 },
+        '광운대리점': { '번호이동': 600000, '기기변경': 550000 },
         'KT': { '번호이동': 580000, '기기변경': 520000 },
         'LG U+': { '번호이동': 610000, '기기변경': 560000 }
       }
@@ -2730,15 +2785,17 @@ var PRICE_DB = {
     {
       id: 'iphone-17', cat: '아이폰', name: '아이폰 17',
       storages: { '256GB': 1300000, '512GB': 1500000 },
-      carriers: ['SKT', 'KT', 'LG U+'],
-      pub: { 'SKT': 300000, 'KT': 280000, 'LG U+': 290000 },
+      carriers: ['SKT', '광운대리점', 'KT', 'LG U+'],
+      pub: { 'SKT': 300000, '광운대리점': 300000, 'KT': 280000, 'LG U+': 290000 },
       extra: {
         'SKT': { '번호이동': 250000, '기기변경': 200000 },
+        '광운대리점': { '번호이동': 250000, '기기변경': 200000 },
         'KT': { '번호이동': 240000, '기기변경': 200000 },
         'LG U+': { '번호이동': 260000, '기기변경': 210000 }
       },
       policy: {
         'SKT': { '번호이동': 550000, '기기변경': 500000 },
+        '광운대리점': { '번호이동': 550000, '기기변경': 500000 },
         'KT': { '번호이동': 530000, '기기변경': 480000 },
         'LG U+': { '번호이동': 560000, '기기변경': 510000 }
       }
@@ -2746,15 +2803,17 @@ var PRICE_DB = {
     {
       id: 'galaxy-a37', cat: '중저가', name: '갤럭시 A37',
       storages: { '128GB': 550000 },
-      carriers: ['SKT', 'KT', 'LG U+'],
-      pub: { 'SKT': 180000, 'KT': 170000, 'LG U+': 175000 },
+      carriers: ['SKT', '광운대리점', 'KT', 'LG U+'],
+      pub: { 'SKT': 180000, '광운대리점': 180000, 'KT': 170000, 'LG U+': 175000 },
       extra: {
         'SKT': { '번호이동': 150000, '기기변경': 120000 },
+        '광운대리점': { '번호이동': 150000, '기기변경': 120000 },
         'KT': { '번호이동': 140000, '기기변경': 110000 },
         'LG U+': { '번호이동': 150000, '기기변경': 120000 }
       },
       policy: {
         'SKT': { '번호이동': 330000, '기기변경': 300000 },
+        '광운대리점': { '번호이동': 330000, '기기변경': 300000 },
         'KT': { '번호이동': 320000, '기기변경': 290000 },
         'LG U+': { '번호이동': 340000, '기기변경': 310000 }
       }
@@ -2762,15 +2821,17 @@ var PRICE_DB = {
     {
       id: 'galaxy-wide9', cat: '키즈/효도', name: '갤럭시 와이드9',
       storages: { '64GB': 300000 },
-      carriers: ['SKT', 'KT', 'LG U+'],
-      pub: { 'SKT': 100000, 'KT': 90000, 'LG U+': 95000 },
+      carriers: ['SKT', '광운대리점', 'KT', 'LG U+'],
+      pub: { 'SKT': 100000, '광운대리점': 100000, 'KT': 90000, 'LG U+': 95000 },
       extra: {
         'SKT': { '번호이동': 80000, '기기변경': 60000 },
+        '광운대리점': { '번호이동': 80000, '기기변경': 60000 },
         'KT': { '번호이동': 80000, '기기변경': 60000 },
         'LG U+': { '번호이동': 80000, '기기변경': 60000 }
       },
       policy: {
         'SKT': { '번호이동': 200000, '기기변경': 180000 },
+        '광운대리점': { '번호이동': 200000, '기기변경': 180000 },
         'KT': { '번호이동': 190000, '기기변경': 170000 },
         'LG U+': { '번호이동': 210000, '기기변경': 190000 }
       }
@@ -2780,6 +2841,7 @@ var PRICE_DB = {
 
 var CARRIER_PLANS = {
   'SKT': ['5GX 프리미엄', '5GX 스탠다드', '5GX 슬림'],
+  '광운대리점': ['5GX 프리미엄', '5GX 스탠다드', '5GX 슬림'],   // ★ SKT와 별도 관리 (임시: SKT 예시와 동일)
   'KT': ['5G 시그니처', '5G 슬림', '5G 베이직'],
   'LG U+': ['5G 시그니처', '5G 스탠다드', '5G 라이트']
 };
@@ -2790,10 +2852,12 @@ var CARRIER_PLANS = {
 (function () {
   'use strict';
 
-  var CARRIERS = ['SKT', 'KT', 'LG U+'];
+  var CARRIERS = ['SKT', '광운대리점', 'KT', 'LG U+'];   // ★ 2026-12-31-1: SK 거래처 2곳 — SKT(PS) · 광운대리점
+  var CARRIER_LABELS = { 'SKT': 'SKT (PS)', '광운대리점': '광운대리점', 'KT': 'KT', 'LG U+': 'LG U+' };
+  function carrierLabel(c) { return CARRIER_LABELS[c] || c || ''; }
   var MVNO_SHEETS = ['알뜰폰1', '알뜰폰2'];
-  var CARRIER_TO_SHEET = { 'SKT': 'SKT', 'KT': 'KT', 'LG U+': 'LG U+', 'LG': 'LG U+' };
-  var SHEET_TO_CARRIER = { 'SKT': 'SKT', 'KT': 'KT', 'LG U+': 'LG U+', '알뜰폰1': '알뜰폰1', '알뜰폰2': '알뜰폰2' };
+  var CARRIER_TO_SHEET = { 'SKT': 'SKT', '광운대리점': '광운대리점', 'KT': 'KT', 'LG U+': 'LG U+', 'LG': 'LG U+' };
+  var SHEET_TO_CARRIER = { 'SKT': 'SKT', '광운대리점': '광운대리점', 'KT': 'KT', 'LG U+': 'LG U+', '알뜰폰1': '알뜰폰1', '알뜰폰2': '알뜰폰2' };
   var NAV_ACTIVE_CLASS = 'px-4 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-emerald-600 text-emerald-700 flex items-center gap-1.5 whitespace-nowrap';
   var NAV_IDLE_CLASS = 'px-4 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 flex items-center gap-1.5 whitespace-nowrap';
 
@@ -3517,15 +3581,16 @@ var CARRIER_PLANS = {
         return carriers.map(function (c) {
           var pr = priceFor(m, c, joinType, st);
           var color = c === 'SKT' ? 'bg-rose-50 hover:bg-rose-100 text-rose-700 border-rose-200'
-            : (c === 'KT' ? 'bg-sky-50 hover:bg-sky-100 text-sky-700 border-sky-200' : 'bg-fuchsia-50 hover:bg-fuchsia-100 text-fuchsia-700 border-fuchsia-200');
-          return '<button type="button" data-model="' + escapeHtml(m.id) + '" data-carrier="' + escapeHtml(c) + '" data-join="' + escapeHtml(joinType) + '" class="price-chip px-2 py-1 rounded-lg border text-[11px] font-bold tabular-nums transition ' + color + '">' + escapeHtml(c) + ' ' + escapeHtml(formatShortMan(pr)) + '</button>';
+            : (c === '광운대리점' ? 'bg-teal-50 hover:bg-teal-100 text-teal-700 border-teal-200'
+            : (c === 'KT' ? 'bg-sky-50 hover:bg-sky-100 text-sky-700 border-sky-200' : 'bg-fuchsia-50 hover:bg-fuchsia-100 text-fuchsia-700 border-fuchsia-200'));
+          return '<button type="button" data-model="' + escapeHtml(m.id) + '" data-carrier="' + escapeHtml(c) + '" data-join="' + escapeHtml(joinType) + '" class="price-chip px-2 py-1 rounded-lg border text-[11px] font-bold tabular-nums transition ' + color + '">' + escapeHtml(carrierLabel(c)) + ' ' + escapeHtml(formatShortMan(pr)) + '</button>';
         }).join(' ');
       }
       var catColor = m.cat === '아이폰' ? 'bg-slate-100 text-slate-700' : (m.cat === '갤럭시' ? 'bg-emerald-100 text-emerald-800' : (m.cat === '중저가' ? 'bg-amber-100 text-amber-800' : 'bg-violet-100 text-violet-800'));
       return '<tr class="hover:bg-slate-50/60">'
         + '<td class="py-3 px-4"><span class="px-2 py-0.5 rounded-md text-[11px] font-bold ' + catColor + '">' + escapeHtml(m.cat) + '</span></td>'
         + '<td class="py-3 px-4"><div class="font-bold text-slate-900">' + escapeHtml(m.name) + '</div><div class="text-[11px] text-slate-400">기준 ' + escapeHtml(st) + ' · 출고가 ' + escapeHtml(formatWon(m.storages[st])) + '</div></td>'
-        + '<td class="py-3 px-4"><div class="flex flex-wrap gap-1">' + m.carriers.map(function (c) { return '<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold">' + escapeHtml(c) + '</span>'; }).join('') + '</div></td>'
+        + '<td class="py-3 px-4"><div class="flex flex-wrap gap-1">' + m.carriers.map(function (c) { return '<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold">' + escapeHtml(carrierLabel(c)) + '</span>'; }).join('') + '</div></td>'
         + '<td class="py-3 px-4"><div class="flex flex-wrap gap-1">' + chips('번호이동') + '</div></td>'
         + '<td class="py-3 px-4"><div class="flex flex-wrap gap-1">' + chips('기기변경') + '</div></td>'
         + '<td class="py-3 px-4 text-right"><button type="button" data-model="' + escapeHtml(m.id) + '" data-open-modal="1" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold">판매등록</button></td>'
@@ -3728,7 +3793,7 @@ var CARRIER_PLANS = {
 
     var badge = document.getElementById('modal-cat-badge');
     if (badge) badge.textContent = model.cat || '기종';
-    document.getElementById('modal-model-sub').textContent = model.name + ' · ' + carrier + ' · ' + joinType;
+    document.getElementById('modal-model-sub').textContent = model.name + ' · ' + carrierLabel(carrier) + ' · ' + joinType;
 
     var fm = (rec && rec.form) || null;
     // 값 채우기
@@ -3870,7 +3935,7 @@ var CARRIER_PLANS = {
     var base = getBaseOpenDate();
     if (carrier === 'KT') return new Date(base.getFullYear(), base.getMonth() + 4, 1);
     if (carrier === 'LG U+') return new Date(base.getFullYear(), base.getMonth(), base.getDate() + 93);
-    return new Date(base.getFullYear(), base.getMonth() + 1, 1);   // SKT: 당월 유지 → 다음 달 1일
+    return new Date(base.getFullYear(), base.getMonth() + 1, 1);   // SKT·광운대리점: 당월 유지 → 다음 달 1일
   }
   function getPlanChangeDateObj() {
     var base = getBaseOpenDate();
@@ -3900,7 +3965,7 @@ var CARRIER_PLANS = {
     var aHint = document.getElementById('hint-addon-cancel');
     var pHint = document.getElementById('hint-plan-change');
     if (aHint) aHint.textContent = '기본: ' + (key === 'KT' ? 'KT 부가서비스 M+3개월 유지 → 4개월째 달 말 다음 날부터 해지 가능'
-      : key === 'LG U+' ? 'LG U+ 부가서비스 93일 유지 → 94일째부터 해지 가능' : 'SKT 부가서비스는 당월 유지 → 다음 달 1일부터 해지 가능');
+      : key === 'LG U+' ? 'LG U+ 부가서비스 93일 유지 → 94일째부터 해지 가능' : ((key === '광운대리점' ? '광운대리점(SKT)' : 'SKT') + ' 부가서비스는 당월 유지 → 다음 달 1일부터 해지 가능'));
     if (pHint) pHint.textContent = '기본: ' + (document.getElementById('opt-support-type').value === '선택약정' ? '선택약정 4개월 후 변경 가능' : '공시지원금 183일(약 6개월) 유지 후 변경 가능');
   }
 
@@ -4199,7 +4264,7 @@ var CARRIER_PLANS = {
   function sheetRowToRecord(r, month, file) {
     var carrier = SHEET_TO_CARRIER[r.sheet] || r.sheet;
     var soldAt = (sheetSaleDayToYmd(month, r.saleDay) || (month + '-01')) + ' 00:00';
-    var ptype = r.productType || ((r.sheet === 'SKT' || r.sheet === 'KT' || r.sheet === 'LG U+') ? ((String(r.joinType || '').trim() === '인') ? 'wired' : 'mobile') : 'mvno');
+    var ptype = r.productType || ((r.sheet === 'SKT' || r.sheet === '광운대리점' || r.sheet === 'KT' || r.sheet === 'LG U+') ? ((String(r.joinType || '').trim() === '인') ? 'wired' : 'mobile') : 'mvno');
     var guide = parseGuideFromMemo(r.memo || '', month);
     var rec = {
       rid: 's|' + (file || '') + '|' + r.sheet + '|' + r.row,
@@ -4592,7 +4657,7 @@ var CARRIER_PLANS = {
       if (canceled) badges += '<span class="px-1 py-0.5 rounded bg-slate-700 text-white text-[9px] font-bold mr-1 align-middle">개통취소</span>';
       if (!canceled) badges += usedMarginBadgeHtml(usedMarginOf(r));
       if (g.hasTag) badges += '<span class="px-1 py-0.5 rounded bg-rose-600 text-white text-[9px] font-bold mr-1 align-middle">법대</span>';
-      var typeText = (r.carrier || '') + ' · ' + (r.productType === 'mvno' ? '알뜰폰 ' + (r.mvnoJoinType || r.joinType || '') : (r.productType === 'wired' ? '유선' : (r.joinType || '')));
+      var typeText = carrierLabel(r.carrier || '') + ' · ' + (r.productType === 'mvno' ? '알뜰폰 ' + (r.mvnoJoinType || r.joinType || '') : (r.productType === 'wired' ? '유선' : (r.joinType || '')));
       var statusHtml;
       if (canceled) statusHtml = '<span class="text-slate-400 font-semibold">개통취소(합계 제외)</span>';
       else if (r.synced) statusHtml = '<span class="text-emerald-700 font-semibold">시트 전송 ✅</span>' + (r.sheetName ? '<div class="text-[10px] text-slate-400">' + escapeHtml(r.sheetName) + ' ' + (r.sheetRow || '') + '행</div>' : '');
@@ -4621,7 +4686,7 @@ var CARRIER_PLANS = {
     var monthSales = monthSalesAll.filter(function (s) { return !isCanceledSale(s); });
     var canceledCount = monthSalesAll.length - monthSales.length;
     var synced = monthSales.filter(function (s) { return s.synced; }).length;
-    var counts = { 'SKT': 0, 'KT': 0, 'LG U+': 0, '알뜰폰1': 0, '알뜰폰2': 0 };
+    var counts = { 'SKT': 0, '광운대리점': 0, 'KT': 0, 'LG U+': 0, '알뜰폰1': 0, '알뜰폰2': 0 };
     monthSales.forEach(function (s) {
       var c = (s.carrier === 'LG') ? 'LG U+' : (s.carrier || '');
       if (s.productType === 'mvno') c = s.sheetName || c;
@@ -4630,9 +4695,9 @@ var CARRIER_PLANS = {
     });
     var countsEl = document.getElementById('kpi-carrier-counts');
     if (countsEl) {
-      var colorMap = { 'SKT': 'bg-rose-50 text-rose-700', 'KT': 'bg-sky-50 text-sky-700', 'LG U+': 'bg-fuchsia-50 text-fuchsia-700', '알뜰폰1': 'bg-violet-50 text-violet-700', '알뜰폰2': 'bg-indigo-50 text-indigo-700' };
-      countsEl.innerHTML = ['SKT', 'KT', 'LG U+', '알뜰폰1', '알뜰폰2'].map(function (c) {
-        return '<span class="px-2 py-0.5 rounded-md ' + (colorMap[c] || 'bg-slate-100 text-slate-600') + ' tabular-nums">' + c + ' ' + (counts[c] || 0) + '건</span>';
+      var colorMap = { 'SKT': 'bg-rose-50 text-rose-700', '광운대리점': 'bg-teal-50 text-teal-700', 'KT': 'bg-sky-50 text-sky-700', 'LG U+': 'bg-fuchsia-50 text-fuchsia-700', '알뜰폰1': 'bg-violet-50 text-violet-700', '알뜰폰2': 'bg-indigo-50 text-indigo-700' };
+      countsEl.innerHTML = ['SKT', '광운대리점', 'KT', 'LG U+', '알뜰폰1', '알뜰폰2'].map(function (c) {
+        return '<span class="px-2 py-0.5 rounded-md ' + (colorMap[c] || 'bg-slate-100 text-slate-600') + ' tabular-nums">' + escapeHtml(carrierLabel(c)) + ' ' + (counts[c] || 0) + '건</span>';
       }).join('');
     }
     var total = monthSales.length;
@@ -5080,7 +5145,7 @@ var CARRIER_PLANS = {
     if (!tbody) return;
     var rows = state.settleFilteredRows || state.settleAllRows;
     if (!rows) { tbody.innerHTML = ''; return; }
-    var order = ['SKT', 'KT', 'LG U+', '알뜰폰1', '알뜰폰2'];
+    var order = ['SKT', '광운대리점', 'KT', 'LG U+', '알뜰폰1', '알뜰폰2'];
     var by = {};
     rows.forEach(function (r) {
       if (isCanceledSale(r)) return;
@@ -5097,7 +5162,7 @@ var CARRIER_PLANS = {
       var vat = Math.round(o.sales / 11);
       var net = o.sales - vat - o.payback;
       return '<tr class="' + (bold ? 'bg-slate-50 font-bold' : '') + '">'
-        + '<td class="py-2 px-4">' + escapeHtml(label) + '</td>'
+        + '<td class="py-2 px-4">' + escapeHtml(carrierLabel(label)) + '</td>'
         + '<td class="py-2 px-4 tabular-nums">' + o.count + '건</td>'
         + '<td class="py-2 px-4 tabular-nums">' + formatWon(o.sales) + '</td>'
         + '<td class="py-2 px-4 tabular-nums">' + formatWon(o.payback) + '</td>'
@@ -5476,9 +5541,10 @@ var CARRIER_PLANS = {
   }
 
   // ---------- 안내 문자 문구 (원본 문구 틀 유지) ----------
-  var CARRIER_APP_NAME = { 'SKT': 'T월드', 'KT': '마이케이티(My KT)', 'LG U+': 'U+one(유플러스원)' };
+  var CARRIER_APP_NAME = { 'SKT': 'T월드', '광운대리점': 'T월드', 'KT': '마이케이티(My KT)', 'LG U+': 'U+one(유플러스원)' };
   var WIRED_CS_INFO = {
     'SKT': { name: 'SK 브로드밴드 고객센터', tel: '106', app: 'B world' },
+    '광운대리점': { name: 'SK 브로드밴드 고객센터', tel: '106', app: 'B world' },
     'KT': { name: 'KT 인터넷·TV 고객센터', tel: '100', app: '마이케이티(My KT)' },
     'LG U+': { name: 'LG유플러스 홈 고객센터', tel: '101', app: 'U+one(유플러스원)' }
   };
@@ -5978,7 +6044,7 @@ var CARRIER_PLANS = {
       state.qm.model = m;
       qmFillStorages('');
       document.getElementById('modal-cat-badge').textContent = m.cat || '기종';
-      document.getElementById('modal-model-sub').textContent = m.name + ' · ' + document.getElementById('opt-carrier').value + ' · ' + document.getElementById('opt-join-type').value;
+      document.getElementById('modal-model-sub').textContent = m.name + ' · ' + carrierLabel(document.getElementById('opt-carrier').value) + ' · ' + document.getElementById('opt-join-type').value;
       var c = document.getElementById('opt-carrier').value, jt = document.getElementById('opt-join-type').value;
       document.getElementById('input-carrier-sub').value = (m.pub && m.pub[c]) || 0;
       document.getElementById('input-extra-subsidy').value = (m.extra && m.extra[c] && m.extra[c][jt]) || 0;
